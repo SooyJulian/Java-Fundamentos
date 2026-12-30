@@ -1,9 +1,7 @@
-import java.util.Scanner;
 import javax.swing.JOptionPane;
 
 public class Condicionales1 {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         int num;
 
         num = Integer.parseInt(JOptionPane.showInputDialog("Ingrese un número entero: "));
