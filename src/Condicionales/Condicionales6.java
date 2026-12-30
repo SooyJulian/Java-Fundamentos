@@ -1,10 +1,7 @@
-import java.util.Scanner;
-
 import javax.swing.JOptionPane;
 
 public class Condicionales6 {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         int n1, n2;
 
         n1 = Integer.parseInt(JOptionPane.showInputDialog("Digita el primer nùmero"));

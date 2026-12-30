@@ -1,9 +1,7 @@
-import java.util.Scanner;
 import javax.swing.JOptionPane;
 
 public class Condicionales4 {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         double compra, t;
 
         compra = Double.parseDouble(JOptionPane.showInputDialog("Digita cuanto compro el cliente"));
